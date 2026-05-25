@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\leitg\\OneDrive - SP\u0160EaG V \u00DA\u017Elabin\u011B\\druhy\\UPG\\spojovacka\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C639C9C-0B63-6C78-596C-FA90374C1AF1}|spojovacka\\spojovacka.csproj|c:\\users\\leitg\\onedrive - sp\u0161eag v \u00FA\u017Elabin\u011B\\druhy\\upg\\spojovacka\\spojovacka\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C639C9C-0B63-6C78-596C-FA90374C1AF1}|spojovacka\\spojovacka.csproj|solutionrelative:spojovacka\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C639C9C-0B63-6C78-596C-FA90374C1AF1}|spojovacka\\spojovacka.csproj|c:\\users\\leitg\\onedrive - sp\u0161eag v \u00FA\u017Elabin\u011B\\druhy\\upg\\spojovacka\\spojovacka\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6C639C9C-0B63-6C78-596C-FA90374C1AF1}|spojovacka\\spojovacka.csproj|solutionrelative:spojovacka\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\leitg\\OneDrive - SP\u0160EaG V \u00DA\u017Elabin\u011B\\druhy\\UPG\\spojovacka\\spojovacka\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "spojovacka\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\leitg\\OneDrive - SP\u0160EaG V \u00DA\u017Elabin\u011B\\druhy\\UPG\\spojovacka\\spojovacka\\MainWindow.xaml",
+              "RelativeToolTip": "spojovacka\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-16T09:54:50.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\leitg\\OneDrive - SP\u0160EaG V \u00DA\u017Elabin\u011B\\druhy\\UPG\\spojovacka\\spojovacka\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "spojovacka\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\leitg\\OneDrive - SP\u0160EaG V \u00DA\u017Elabin\u011B\\druhy\\UPG\\spojovacka\\spojovacka\\MainWindow.xaml.cs",
+              "RelativeToolTip": "spojovacka\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T09:54:48.245Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

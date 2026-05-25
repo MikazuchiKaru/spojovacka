@@ -1,0 +1,86 @@
+﻿<Window x:Class="spojovacka.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:spojovacka"
+        mc:Ignorable="d"
+        Title="Přiřazovací cvičení" Height="600" Width="800"
+        Background="#F3F4F6" FontFamily="Segoe UI, Tahoma, sans-serif">
+    
+    <Window.Resources>
+        <Style TargetType="Button">
+            <Setter Property="Foreground" Value="#1F2937"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" 
+                                CornerRadius="8" 
+                                Padding="10,5">
+                            <Border.Effect>
+                                <DropShadowEffect Color="Black" Opacity="0.1" BlurRadius="6" ShadowDepth="2" Direction="270"/>
+                            </Border.Effect>
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Opacity" Value="0.85"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+    </Window.Resources>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="White" Padding="15" Margin="15" CornerRadius="10" Panel.ZIndex="10">
+            <Border.Effect>
+                <DropShadowEffect Color="Black" Opacity="0.05" BlurRadius="10" ShadowDepth="3"/>
+            </Border.Effect>
+            <StackPanel Orientation="Horizontal">
+                <ComboBox x:Name="KombiSady" Width="180" Margin="0,0,15,0" Height="35" DisplayMemberPath="Nazev" SelectionChanged="KombiSady_SelectionChanged" FontSize="14"/>
+                <Button Content="Načíst CSV" Width="100" Margin="0,0,10,0" Height="35" Background="White" Click="NacistCsv_Click"/>
+                <Button Content="Nové cvičení" Width="110" Margin="0,0,10,0" Height="35" Background="White" Click="Vygenerovat_Click"/>
+                <Button Content="Odevzdat" Width="100" Margin="0,0,15,0" Height="35" Background="#10B981" Foreground="White" Click="Odevzdat_Click"/>
+                <TextBlock x:Name="TextSkore" VerticalAlignment="Center" FontWeight="Bold" FontSize="18" Foreground="#374151"/>
+            </StackPanel>
+        </Border>
+
+        <Grid Grid.Row="1" x:Name="HerniPlocha" SizeChanged="HerniPlocha_SizeChanged">
+            <Canvas x:Name="KresliciPlatno" IsHitTestVisible="False" Panel.ZIndex="5"/>
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="2*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <ItemsControl x:Name="LevePolozkyControl" Grid.Column="0" VerticalAlignment="Center" HorizontalAlignment="Center">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Button Content="{Binding Text}" Width="180" Height="50" Margin="10,15" 
+                                    Background="{Binding Barva}" Tag="{Binding}" Click="Polozka_Click" FontSize="14"/>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+
+                <ItemsControl x:Name="PravePolozkyControl" Grid.Column="2" VerticalAlignment="Center" HorizontalAlignment="Center">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Button Content="{Binding Text}" Width="180" Height="50" Margin="10,15" 
+                                    Background="{Binding Barva}" Tag="{Binding}" Click="Polozka_Click" FontSize="14"/>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </Grid>
+        </Grid>
+    </Grid>
+</Window>
